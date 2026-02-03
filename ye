@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>💘 Valentine?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff0f5;
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    h1 {
+      color: #e75480;
+      margin-bottom: 40px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    #yesBtn {
+      background-color: #e75480;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #cccccc;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Will you be my Valentine’s Date? 💘</h1>
+
+<div class="buttons">
+  <button id="yesBtn">YES 💖</button>
+  <button id="noBtn">NO 🙃</button>
+</div>
+
+<script>
+  let yesSize = 20;
+
+  document.getElementById("noBtn").addEventListener("click", () => {
+    yesSize += 10;
+    document.getElementById("yesBtn").style.fontSize = yesSize + "px";
+  });
+
+  document.getElementById("yesBtn").addEventListener("click", () => {
+    document.body.innerHTML = `
+      <h1 style="color:#e75480;">YAY!!! 💖🎉</h1>
+      <p style="font-size:22px;">It’s a date 😌</p>
+    `;
+  });
+</script>
+
+</body>
+</html>
